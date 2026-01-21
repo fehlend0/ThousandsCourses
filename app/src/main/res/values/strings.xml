@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">ThousandsCourses</string>
+    <string name="thousands_courses">Тысячи курсов\nв одном месте</string>
+    <string name="courses_examples">Примеры названий курсов.</string>
+    <string name="further">Продолжить</string>
+    <string name="sign_in">Вход</string>
+    <string name="vk">ВКонтакте</string>
+    <string name="ok">Одноклассники</string>
+    <string name="no_account">Нет аккаунта?</string>
+    <string name="sign_up">Регистрация</string>
+    <string name="forgot_password">Забыл пароль</string>
+    <string name="example_gmail_com">example@gmail.com</string>
+    <string name="enter_password">Введите пароль</string>
+    <string name="email_label">Email</string>
+    <string name="password">Пароль</string>
+    <string name="error_email_empty">Введите email</string>
+    <string name="error_email_cyrillic_not_allowed">Email должен быть введён латиницей</string>
+    <string name="error_email_invalid_format">Введите email в формате name@example.com</string>
+    <string name="error_password_empty">Введите пароль</string>
+    <string name="main">Главная</string>
+    <string name="favourites">Избранное</string>
+    <string name="profile">Аккаунт</string>
+    <string name="search_courses">Search courses...</string>
+    <string name="search">Поиск</string>
+    <string name="filter">Фильтрация</string>
+    <string name="by_add_date">По дате добавления</string>
+    <string name="details">Подробнее</string>
+    <string name="arrow_forward">Стрелка вперед</string>
+    <string name="rating">Оценка</string>
+    <string name="add_to_favourites">Добавить в избранное</string>
+    <string name="nothing_found">Ничего не найдено</string>
+    <string name="favourite_courses">Избранное</string>
+    <string name="account">Профиль</string>
+</resources>

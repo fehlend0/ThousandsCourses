@@ -1,0 +1,58 @@
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+# Gradle Wrapper properties
+gradle-wrapper.properties
+
+# Local configuration
+local.properties
+
+# IntelliJ / Android Studio
+.idea/
+*.iml
+*.hprof
+*.log
+captures/
+out/
+
+# Android Studio navigation
+.navigation/
+
+# Kotlin/JS caches
+.kotlinc/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Generated files
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+
+# NDK / CMake
+.externalNativeBuild/
+.cxx/
+
+# Jetpack Compose (build caches, generated code)
+*.kotlin_module
+generated/
+
+# Proguard / R8
+*.mapping
+*.pro
+
+# Signing keys
+*.jks
+*.keystore
+
+# Optional: Backup files
+*.bak
+*.swp
