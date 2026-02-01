@@ -10,8 +10,8 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
 import androidx.compose.ui.Modifier
 import dagger.hilt.android.AndroidEntryPoint
-import ru.vchernysheva.thousandscourses.ui.theme.ThousandsCoursesTheme
-import ru.vchernysheva.thousandscourses.view.root.RootView
+import ru.vchernysheva.thousandscourses.core.ui.theme.ThousandsCoursesTheme
+import ru.vchernysheva.thousandscourses.root.RootView
 
 @AndroidEntryPoint
 class MainActivity : ComponentActivity() {

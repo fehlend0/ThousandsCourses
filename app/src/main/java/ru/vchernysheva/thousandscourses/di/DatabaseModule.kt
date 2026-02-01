@@ -7,8 +7,8 @@ import dagger.Provides
 import dagger.hilt.InstallIn
 import dagger.hilt.android.qualifiers.ApplicationContext
 import dagger.hilt.components.SingletonComponent
-import ru.vchernysheva.thousandscourses.database.CourseDao
-import ru.vchernysheva.thousandscourses.database.CourseDatabase
+import ru.vchernysheva.thousandscourses.data.courses.database.CourseDao
+import ru.vchernysheva.thousandscourses.data.courses.database.CourseDatabase
 import javax.inject.Singleton
 
 @Module

@@ -6,7 +6,7 @@ import dagger.hilt.InstallIn
 import dagger.hilt.components.SingletonComponent
 import retrofit2.Retrofit
 import retrofit2.converter.gson.GsonConverterFactory
-import ru.vchernysheva.thousandscourses.service.CourseApi
+import ru.vchernysheva.thousandscourses.data.courses.service.CourseApi
 import javax.inject.Singleton
 
 @Module

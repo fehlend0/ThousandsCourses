@@ -16,6 +16,10 @@ foundation = "1.10.1"
 retrofit = "2.9.0"
 accompanist = "0.34.0"
 room = "2.8.4"
+appcompat = "1.7.1"
+material = "1.10.0"
+navigationComposeVersion = "2.9.7"
+material3 = "1.4.0"
 
 
 
@@ -50,6 +54,10 @@ accompanist-systemuicontroller = { group = "com.google.accompanist", name = "acc
 androidx-room-runtime = { group = "androidx.room", name = "room-runtime", version.ref = "room" }
 androidx-room-ktx = { group = "androidx.room", name = "room-ktx", version.ref = "room" }
 androidx-room-compiler = { group = "androidx.room", name = "room-compiler", version.ref = "room" }
+androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+material = { group = "com.google.android.material", name = "material", version.ref = "material" }
+navigation-compose = { group = "androidx.navigation", name = "navigation-compose", version.ref = "navigationComposeVersion" }
+androidx-material3 = { group = "androidx.compose.material3", name = "material3", version.ref = "material3" }
 
 
 
@@ -58,4 +66,5 @@ android-application = { id = "com.android.application", version.ref = "agp" }
 kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
 kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
 hilt = { id = "com.google.dagger.hilt.android", version.ref = "hilt-version" }
+android-library = { id = "com.android.library", version.ref = "agp" }
 
