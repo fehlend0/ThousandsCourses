@@ -7,8 +7,8 @@ import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
-import ru.vchernysheva.thousandscourses.data.courses.database.CourseRepository
-import ru.vchernysheva.thousandscourses.data.courses.service.dto.Course
+import ru.vchernysheva.thousandscourses.domain.courses.repository.CourseRepository
+import ru.vchernysheva.thousandscourses.domain.courses.model.Course
 import javax.inject.Inject
 
 @HiltViewModel

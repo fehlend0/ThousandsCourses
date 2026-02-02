@@ -2,7 +2,7 @@ package ru.vchernysheva.thousandscourses.root
 
 import androidx.lifecycle.ViewModel
 import dagger.hilt.android.lifecycle.HiltViewModel
-import ru.vchernysheva.thousandscourses.data.preferences.AppPreferences
+import ru.vchernysheva.thousandscourses.domain.preferences.AppPreferences
 import javax.inject.Inject
 
 @HiltViewModel

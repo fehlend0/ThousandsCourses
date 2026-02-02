@@ -1,4 +1,4 @@
-package ru.vchernysheva.thousandscourses.data.courses.service.dto
+package ru.vchernysheva.thousandscourses.domain.courses.model
 
 data class Course(
     val id: Int,

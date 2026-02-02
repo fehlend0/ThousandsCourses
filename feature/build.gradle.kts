@@ -53,6 +53,5 @@ dependencies {
     kapt(libs.hilt.compiler)
     implementation(libs.hilt.navigation.compose)
     implementation(project(":core"))
-    implementation(project(":data"))
     implementation(project(":domain"))
 }
