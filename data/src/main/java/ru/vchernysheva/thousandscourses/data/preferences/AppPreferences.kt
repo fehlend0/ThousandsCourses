@@ -4,24 +4,25 @@ import android.content.Context
 import android.content.SharedPreferences
 import androidx.core.content.edit
 import dagger.hilt.android.qualifiers.ApplicationContext
+import ru.vchernysheva.thousandscourses.domain.preferences.AppPreferences
 import javax.inject.Inject
 import javax.inject.Singleton
 
 @Singleton
-class AppPreferences @Inject constructor(
+class AppPreferencesImpl @Inject constructor(
     @ApplicationContext context: Context
-) {
+) : AppPreferences {
 
     private val prefs: SharedPreferences =
         context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
 
-    fun setOnboardingCompleted(completed: Boolean) {
+    override fun setOnboardingCompleted(completed: Boolean) {
         prefs.edit {
             putBoolean(KEY_ONBOARDING_COMPLETED, completed)
         }
     }
 
-    fun isOnboardingCompleted(): Boolean {
+    override fun isOnboardingCompleted(): Boolean {
         return prefs.getBoolean(KEY_ONBOARDING_COMPLETED, false)
     }
 

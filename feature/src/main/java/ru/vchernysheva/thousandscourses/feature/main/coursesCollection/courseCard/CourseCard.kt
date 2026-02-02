@@ -27,7 +27,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import ru.vchernysheva.thousandscourses.feature.R
 import ru.vchernysheva.thousandscourses.core.date.toLocalizedDate
-import ru.vchernysheva.thousandscourses.data.courses.service.dto.Course
+import ru.vchernysheva.thousandscourses.domain.courses.model.Course
 import ru.vchernysheva.thousandscourses.core.ui.reusable.buttons.InlineButton
 import ru.vchernysheva.thousandscourses.core.ui.reusable.buttons.RoundIconButton
 import ru.vchernysheva.thousandscourses.core.ui.reusable.textElements.InfoLabel

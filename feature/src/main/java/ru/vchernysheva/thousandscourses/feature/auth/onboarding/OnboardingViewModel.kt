@@ -4,7 +4,7 @@ import androidx.lifecycle.ViewModel
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.asStateFlow
-import ru.vchernysheva.thousandscourses.data.preferences.AppPreferences
+import ru.vchernysheva.thousandscourses.domain.preferences.AppPreferences
 import javax.inject.Inject
 
 @HiltViewModel

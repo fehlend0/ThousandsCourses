@@ -1,7 +1,7 @@
 package ru.vchernysheva.thousandscourses.data.courses.database.mapper
 
 import ru.vchernysheva.thousandscourses.data.courses.database.CourseEntity
-import ru.vchernysheva.thousandscourses.data.courses.service.dto.Course
+import ru.vchernysheva.thousandscourses.domain.courses.model.Course
 
 fun Course.toEntity(): CourseEntity = CourseEntity(
     id = id,

@@ -12,9 +12,9 @@ import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import ru.vchernysheva.thousandscourses.core.date.toSortableLocalDate
-import ru.vchernysheva.thousandscourses.data.courses.database.CourseRepository
-import ru.vchernysheva.thousandscourses.data.courses.service.dto.Course
-import ru.vchernysheva.thousandscourses.domain.SortOrder
+import ru.vchernysheva.thousandscourses.domain.courses.repository.CourseRepository
+import ru.vchernysheva.thousandscourses.domain.courses.model.Course
+import ru.vchernysheva.thousandscourses.domain.courses.util.SortOrder
 import javax.inject.Inject
 
 @HiltViewModel

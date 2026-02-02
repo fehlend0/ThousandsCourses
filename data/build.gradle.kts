@@ -52,6 +52,7 @@ dependencies {
     implementation(libs.androidx.room.runtime)
     kapt(libs.androidx.room.compiler)
     implementation(project(":core"))
+    implementation(project(":domain"))
 }
 
 kapt {
