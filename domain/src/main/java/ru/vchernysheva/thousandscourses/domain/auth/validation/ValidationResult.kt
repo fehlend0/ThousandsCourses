@@ -1,4 +1,4 @@
-package ru.vchernysheva.thousandscourses.feature.auth.validation
+package ru.vchernysheva.thousandscourses.domain.auth.validation
 
 import androidx.annotation.StringRes
 

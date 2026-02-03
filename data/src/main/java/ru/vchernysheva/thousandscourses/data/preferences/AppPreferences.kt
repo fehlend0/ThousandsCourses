@@ -4,7 +4,7 @@ import android.content.Context
 import android.content.SharedPreferences
 import androidx.core.content.edit
 import dagger.hilt.android.qualifiers.ApplicationContext
-import ru.vchernysheva.thousandscourses.domain.preferences.AppPreferences
+import ru.vchernysheva.thousandscourses.domain.auth.preferences.AppPreferences
 import javax.inject.Inject
 import javax.inject.Singleton
 

@@ -13,10 +13,6 @@
     <string name="enter_password">Введите пароль</string>
     <string name="email_label">Email</string>
     <string name="password">Пароль</string>
-    <string name="error_email_empty">Введите email</string>
-    <string name="error_email_cyrillic_not_allowed">Email должен быть введён латиницей</string>
-    <string name="error_email_invalid_format">Введите email в формате name@example.com</string>
-    <string name="error_password_empty">Введите пароль</string>
     <string name="main">Главная</string>
     <string name="favourites">Избранное</string>
     <string name="profile">Аккаунт</string>
