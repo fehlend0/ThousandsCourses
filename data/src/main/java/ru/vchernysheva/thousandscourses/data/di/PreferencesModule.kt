@@ -5,7 +5,7 @@ import dagger.Module
 import dagger.hilt.InstallIn
 import dagger.hilt.components.SingletonComponent
 import ru.vchernysheva.thousandscourses.data.preferences.AppPreferencesImpl
-import ru.vchernysheva.thousandscourses.domain.preferences.AppPreferences
+import ru.vchernysheva.thousandscourses.domain.auth.preferences.AppPreferences
 
 @Module
 @InstallIn(SingletonComponent::class)

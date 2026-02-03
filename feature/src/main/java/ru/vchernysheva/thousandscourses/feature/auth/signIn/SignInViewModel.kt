@@ -4,8 +4,8 @@ import androidx.lifecycle.ViewModel
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.asStateFlow
-import ru.vchernysheva.thousandscourses.feature.auth.validation.ValidationResult
-import ru.vchernysheva.thousandscourses.feature.auth.validation.AuthInputValidator
+import ru.vchernysheva.thousandscourses.domain.auth.validation.ValidationResult
+import ru.vchernysheva.thousandscourses.domain.auth.validation.AuthInputValidator
 import javax.inject.Inject
 
 @HiltViewModel

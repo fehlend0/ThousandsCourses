@@ -11,36 +11,37 @@ import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
-import ru.vchernysheva.thousandscourses.core.date.toSortableLocalDate
-import ru.vchernysheva.thousandscourses.domain.courses.repository.CourseRepository
 import ru.vchernysheva.thousandscourses.domain.courses.model.Course
+import ru.vchernysheva.thousandscourses.domain.courses.usecases.CheckAnyCoursesUseCase
+import ru.vchernysheva.thousandscourses.domain.courses.usecases.GetCoursesUseCase
+import ru.vchernysheva.thousandscourses.domain.courses.usecases.RefreshCoursesUseCase
+import ru.vchernysheva.thousandscourses.domain.courses.usecases.SetCoursesOrderUseCase
+import ru.vchernysheva.thousandscourses.domain.courses.usecases.ToggleFavoriteUseCase
+import ru.vchernysheva.thousandscourses.domain.courses.usecases.TogglePublishDateSortUseCase
 import ru.vchernysheva.thousandscourses.domain.courses.util.SortOrder
 import javax.inject.Inject
 
 @HiltViewModel
 class CoursesCollectionViewModel @Inject constructor(
-    private val repository: CourseRepository
+    getCourses: GetCoursesUseCase,
+    private val toggleLike: ToggleFavoriteUseCase,
+    private val togglePublishDateSort: TogglePublishDateSortUseCase,
+    private val checkAnyCourses: CheckAnyCoursesUseCase,
+    private val refreshCourses: RefreshCoursesUseCase,
+    private val setCoursesOrder: SetCoursesOrderUseCase
 ) : ViewModel() {
     private var _sortOrder = MutableStateFlow(SortOrder.Unsorted)
 
     val courses: StateFlow<List<Course>> =
-        repository.observeCourses()
+        getCourses()
             .combine(_sortOrder) { list, order ->
-                when (order) {
-                    SortOrder.Unsorted -> list
-                    SortOrder.NewestFirst -> list.sortedByDescending { it.publishDate.toSortableLocalDate() }
-                    SortOrder.OldestFirst -> list.sortedBy { it.publishDate.toSortableLocalDate() }
-                }
+                setCoursesOrder(list = list, order = order)
             }
             .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), emptyList())
 
     fun togglePublishDateSort() {
         _sortOrder.update { current ->
-            when (current) {
-                SortOrder.Unsorted -> SortOrder.NewestFirst
-                SortOrder.NewestFirst -> SortOrder.OldestFirst
-                SortOrder.OldestFirst -> SortOrder.NewestFirst
-            }
+            togglePublishDateSort(currentSortOrder = current)
         }
         setIsSortOrderChanged()
     }
@@ -60,15 +61,14 @@ class CoursesCollectionViewModel @Inject constructor(
 
     init {
         viewModelScope.launch {
-            val hasData = repository.hasCourses()
-            if (!hasData) loadCourses()
+            if (!checkAnyCourses()) loadCourses()
         }
     }
 
     private suspend fun loadCourses() {
         _isLoading.value = true
         try {
-            repository.refreshCourses()
+            refreshCourses()
             _error.value = null
         } catch (e: Exception) {
             _error.value = e.message
@@ -78,6 +78,6 @@ class CoursesCollectionViewModel @Inject constructor(
     }
 
     fun onBookmarkClick(courseId: Int) = viewModelScope.launch {
-        repository.toggleLike(courseId)
+        toggleLike(courseId = courseId)
     }
 }

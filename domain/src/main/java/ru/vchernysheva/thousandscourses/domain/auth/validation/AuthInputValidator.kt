@@ -1,6 +1,6 @@
-package ru.vchernysheva.thousandscourses.feature.auth.validation
+package ru.vchernysheva.thousandscourses.domain.auth.validation
 
-import ru.vchernysheva.thousandscourses.feature.R
+import ru.vchernysheva.thousandscourses.domain.R
 import javax.inject.Inject
 
 class AuthInputValidator @Inject constructor() {
